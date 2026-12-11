@@ -1,6 +1,6 @@
 # PORTFOLIO012_NKF__Negra_Kaj_Flava__public--
 
-{ ISKCON 2025 => Aug and Sep entries }
+{ ISKCON 2025 => Aug and Sep entries for password }
 
 TL;DR - The Cube Tac Toe game.
 
